@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Pizzaria Bella Itália — A pizza que conecta pessoas</title>
+  <meta name="description" content="Pizzaria Bella Itália — pizzas artesanais, forno a lenha, ingredientes frescos e delivery rápido." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="brand">
+      <div class="logo">Bella Itália</div>
+      <div class="tagline">Pizzaria artesanal • Açai</div>
+    </div>
+
+    <nav aria-label="Menu principal">
+      <a href="#inicio">Início</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#promocoes">Promoções</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <button class="menu-toggle" id="mobileMenu" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio" aria-label="Destaque principal">
+    <div class="hero-carousel" id="heroCarousel">
+      <div class="slide active" style="background-image:url('PIZZA1.jpg');"></div>
+      <div class="slide" style="background-image:url('PIZZA2.jpg');"></div>
+      <div class="slide" style="background-image:url('PIZZA3.jpg');"></div>
+    </div>
+    
+    <section class="whatsapp-floating">
+  <a href="https://wa.me/55SEUNUMERO" target="_blank" class="float-btn">
+    <svg viewBox="0 0 32 32" class="wpp-icon">
+      <path fill="#25D366" d="M16 .667C7.64.667.667 7.64.667 16c0 2.733.72 5.403 2.087 7.76L.8 31.2l7.6-1.973A15.26 15.26 0 0 0 16 31.333c8.36 0 15.333-6.973 15.333-15.333S24.36.667 16 .667zm0 27.2c-2.42 0-4.787-.647-6.84-1.88l-.493-.287-4.52 1.173 1.207-4.4-.32-.507A12.65 12.65 0 0 1 3.333 16c0-7.013 5.653-12.667 12.667-12.667 7.013 0 12.667 5.653 12.667 12.667S23.013 27.867 16 27.867z"/>
+      <path fill="#25D366" d="M22.187 19.547c-.373-.187-2.2-1.093-2.54-1.213-.34-.12-.587-.187-.833.187-.247.373-.96 1.213-1.18 1.46-.213.247-.433.28-.807.093-.373-.187-1.573-.58-2.997-1.853-1.107-.987-1.853-2.213-2.067-2.587-.213-.373-.02-.573.167-.76.173-.173.373-.433.56-.647.187-.213.247-.373.373-.62.12-.247.06-.46-.027-.647-.093-.187-.833-2.013-1.147-2.76-.3-.72-.607-.62-.833-.62-.213-.02-.46-.02-.707-.02-.247 0-.647.093-.987.46-.34.373-1.3 1.267-1.3 3.087s1.333 3.58 1.52 3.833c.187.247 2.627 4.013 6.36 5.627.887.38 1.58.607 2.12.78.893.287 1.707.247 2.353.153.72-.107 2.2-.9 2.52-1.773.313-.873.313-1.626.22-1.773-.093-.153-.34-.247-.713-.433z"/>
+    </svg>
+  </a>
+</section>
+
+
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="eyebrow">Sabor artesanal</div>
+        <h1>A pizza que conecta pessoas.</h1>
+        <p class="lead">Sabores artesanais, massa artesanal e ingredientes frescos — direto do forno à sua mesa.</p>
+
+        <div class="cta-row">
+          <button class="btn-cta" onclick="scrollToSection('#cardapio')">Ver Cardápio</button>
+          <button class="btn-secondary" onclick="openWhatsApp()">Pedir pelo WhatsApp</button>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="pizza-spot" aria-hidden="true">
+          <img src="ARTE.jpg" alt="Pizza artesanal fumegante" />
+        </div>
+      </div>
+    </div>
+    
+<!-- LOADER PREMIUM PIZZARIA -->
+<div id="pizza-loader">
+  <div class="loader-content">
+    <img src="https://cdn-icons-png.flaticon.com/512/6978/6978255.png" alt="Pizza" class="pizza-spin">
+    <h2 class="loader-name">Bella Pizza</h2>
+  </div>
+</div>
+
+
+
+    <div class="dots" id="carouselDots" role="tablist" aria-label="Controle do carrossel"></div>
+  </section>
+
+  <!-- SABORES DA CASA -->
+  <section id="cardapio" aria-label="Sabores da Casa">
+    <div class="section-inner">
+      <div class="titles">
+        <h2 class="section-title">Sabores da Casa</h2>
+        <div class="section-sub">Nossas especialidades preparadas com carinho</div>
+      </div>
+
+      <div class="grid">
+        <article class="flavor-card" tabindex="0">
+          <img src="P11.jpg" alt="Pizza Margherita" />
+          <div class="flavor-info"><h3>Margherita</h3><p>Molho de tomate San Marzano, mussarela de búfala, manjericão.</p></div>
+        </article>
+
+        <article class="flavor-card" tabindex="0">
+          <img src="P2.jpg" alt="Pizza Calabresa" />
+          <div class="flavor-info"><h3>Calabresa</h3><p>Calabresa artesanal, cebola caramelizada e toque de pimenta.</p></div>
+        </article>
+
+        <article class="flavor-card" tabindex="0">
+          <img src="P1.jpg" alt="Pizza 4 queijos" />
+          <div class="flavor-info"><h3>4 Queijos</h3><p>Mussarela, gorgonzola, provolone e parmesão gratinados.</p></div>
+        </article>
+
+        <article class="flavor-card" tabindex="0">
+          <img src="P3.jpg" alt="Pizza Pepperoni" />
+          <div class="flavor-info"><h3>Pepperoni</h3><p>Fatias crocantes de pepperoni e queijo extra.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  
+  
+  <section class="acai-precos">
+  <h2 class="acai-title">🍨 Nossos Açaís</h2>
+
+  <div class="acai-precos-container">
+
+    <!-- Tradicional -->
+    <div class="acai-preco-card">
+      <h3>Açaí Tradicional</h3>
+      <p>Puro, cremoso e gelado.</p>
+
+      <div class="sizes">
+        <div><span>300ml</span><strong>R$ 12,90</strong></div>
+        <div><span>500ml</span><strong>R$ 18,90</strong></div>
+        <div><span>700ml</span><strong>R$ 22,90</strong></div>
+      </div>
+    </div>
+
+    <!-- Frutas -->
+    <div class="acai-preco-card">
+      <h3>Açaí com Frutas</h3>
+      <p>Morango, banana, kiwi e mais.</p>
+
+      <div class="sizes">
+        <div><span>300ml</span><strong>R$ 15,90</strong></div>
+        <div><span>500ml</span><strong>R$ 21,90</strong></div>
+        <div><span>700ml</span><strong>R$ 26,90</strong></div>
+      </div>
+    </div>
+
+    <!-- Especial -->
+    <div class="acai-preco-card">
+      <h3>Açaí Especial</h3>
+      <p>Granola, creme e leite condensado.</p>
+
+      <div class="sizes">
+        <div><span>300ml</span><strong>R$ 17,90</strong></div>
+        <div><span>500ml</span><strong>R$ 25,90</strong></div>
+        <div><span>700ml</span><strong>R$ 31,90</strong></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="acai-section">
+  <h2 class="acai-main-title">Açaí Premium da Casa</h2>
+
+  <div class="acai-carousel-container">
+    <h3 class="acai-carousel-title">Escolha Seu Açaí</h3>
+
+    <div class="acai-carousel">
+      <div class="acai-item">
+        <img src="tradicional.jpg" alt="Açaí Tradicional">
+        <h3>Açaí Tradicional</h3>
+        <p>Cremoso, puro e gelado do jeito certo.</p>
+      </div>
+
+      <div class="acai-item">
+        <img src="frutas.jpg" alt="Açaí com Frutas">
+        <h3>Açaí com Frutas</h3>
+        <p>Morangos, banana e granola crocante.</p>
+      </div>
+
+      <div class="acai-item">
+        <img src="especial.jpg" alt="Açaí Especial">
+        <h3>Açaí Especial</h3>
+        <p>Brigadeiro, leite ninho e muito sabor.</p>
+      </div>
+      
+      <div class="acai-item">
+  <img src="cremoso.jpg" alt="Açaí Cremoso">
+  <h3>Açaí Cremoso</h3>
+  <p>Super cremoso, textura premium e sabor intenso.</p>
+</div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+  <!-- PIZZAS MAIS PEDIDAS -->
+<section class="pizzas-populares">
+  <h2 class="pp-title">🍕 Pizzas Mais Pedidas</h2>
+
+  <div class="pp-container">
+
+    <!-- Pizza 1 -->
+    <div class="pp-card">
+      <img src="PIZZA2.jpg" alt="Pizza Calabresa">
+      <h3>Pizza Calabresa</h3>
+      <p>Molho especial, mussarela, calabresa selecionada e cebola.</p>
+      <span class="pp-price">R$ 39,90</span>
+      <a href="#" class="pp-btn">Pedir Agora</a>
+    </div>
+
+    <!-- Pizza 2 -->
+    <div class="pp-card">
+      <img src="catupiri.jpg" alt="Pizza Frango com Catupiry">
+      <h3>Frango com Catupiry</h3>
+      <p>Frango desfiado temperado com catupiry original.</p>
+      <span class="pp-price">R$ 42,90</span>
+      <a href="#" class="pp-btn">Pedir Agora</a>
+    </div>
+
+    <!-- Pizza 3 -->
+    <div class="pp-card">
+      <img src="portuguesa.jpg" alt="Pizza Portuguesa">
+      <h3>Pizza Portuguesa</h3>
+      <p>Presunto, ovos, cebola, ervilha, mussarela e azeitonas.</p>
+      <span class="pp-price">R$ 44,90</span>
+      <a href="#" class="pp-btn">Pedir Agora</a>
+    </div>
+
+  </div>
+</section>
+
+  
+  
+  
+<section class="combos-section">
+  <h2 class="combo-title">📦 Combos Especiais</h2>
+
+  <div class="combos-slider">
+
+    <!-- PIZZA 1 -->
+    <div class="combo-card pizza">
+      <img src="combo.jpg" class="combo-img">
+      <h3>Combo Família</h3>
+      <ul>
+        <li>2 Pizzas Grandes</li>
+        <li>1 Refrigerante 2L</li>
+        <li>Borda recheada grátis</li>
+      </ul>
+      <span class="price">R$ 89,90</span>
+      <a href="#" class="combo-btn">Pedir Agora</a>
+    </div>
+
+    <!-- PIZZA 2 -->
+    <div class="combo-card pizza">
+      <img src="dupla.jpg" class="combo-img">
+      <h3>Combo Dupla</h3>
+      <ul>
+        <li>1 Pizza Grande</li>
+        <li>1 Pizza Média</li>
+        <li>1 Refrigerante Lata</li>
+      </ul>
+      <span class="price">R$ 59,90</span>
+      <a href="#" class="combo-btn">Pedir Agora</a>
+    </div>
+
+    <!-- PIZZA 3 -->
+    <div class="combo-card pizza">
+      <img src="individual.jpg" class="combo-img">
+      <h3>Combo Individual</h3>
+      <ul>
+        <li>1 Pizza Média</li>
+        <li>1 Refrigerante Lata</li>
+        <li>1 Brownie</li>
+      </ul>
+      <span class="price">R$ 39,90</span>
+      <a href="#" class="combo-btn">Pedir Agora</a>
+    </div>
+
+    <!-- AÇAÍ 1 -->
+    <div class="combo-card acai">
+      <img src="duploa.jpg" class="combo-img">
+      <h3>Combo Açaí Duplo</h3>
+      <ul>
+        <li>2 Açaís 500ml</li>
+        <li>2 toppings extras</li>
+        <li>Frutas à escolha</li>
+      </ul>
+      <span class="price">R$ 29,90</span>
+      <a href="#" class="combo-btn">Pedir Agora</a>
+    </div>
+
+    <!-- AÇAÍ 2 -->
+    <div class="combo-card acai">
+      <img src="premiun12.jpg" class="combo-img">
+      <h3>Combo Açaí Premium</h3>
+      <ul>
+        <li>1 Açaí 700ml</li>
+        <li>Morango + Ninho</li>
+        <li>Granola crocante</li>
+      </ul>
+      <span class="price">R$ 24,90</span>
+      <a href="#" class="combo-btn">Pedir Agora</a>
+    </div>
+
+  </div>
+</section>
+
+
+  
+  
+  <section class="cta-final">
+  <div class="cta-content">
+
+    <h2>🔥 Bateu a fome?<br>Peça agora!</h2>
+    <p>Escolha sua melhor opção e receba sua pizza ou açaí rapidinho.</p>
+
+    <div class="cta-buttons">
+      <a href="#" class="cta-btn whatsapp">📲 WhatsApp</a>
+      <a href="#" class="cta-btn ifood">🍽️ iFood / Delivery</a>
+      <a href="#" class="cta-btn cardapio">📜 Ver Cardápio</a>
+    </div>
+
+  </div>
+</section>
+
+  
+  
+  
+  
+  
+  <section class="reviews-section">
+  <h2 class="reviews-title">⭐ Avaliações dos Clientes ⭐</h2>
+
+  <div class="reviews-slider">
+
+    <!-- Slide 1 -->
+    <div class="review active">
+      <p class="review-text">“Pizza maravilhosa! Entrega rápida.”</p>
+      <span class="review-author">— João</span>
+      <div class="stars">★★★★★</div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="review">
+      <p class="review-text">“O açaí mais cremoso da cidade, surreal!”</p>
+      <span class="review-author">— Ana Clara</span>
+      <div class="stars">★★★★★</div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="review">
+      <p class="review-text">“Atendimento impecável e pizza muito saborosa.”</p>
+      <span class="review-author">— Marcelo</span>
+      <div class="stars">★★★★★</div>
+    </div>
+
+  </div>
+</section>
+
+  
+
+  <!-- RODAPÉ/CONTATO -->
+  <footer id="contato" aria-label="Rodapé e contato">
+    <div class="footer-inner">
+      <div>
+        <h3>Bella Itália</h3>
+        <p>Endereço: Rua das Pizzas, 123 — Centro • Horário: 18:00 - 00:00</p>
+        <p>Telefone: (11) 9 9999-9999</p>
+      </div>
+
+      <div>
+        <h4>Horários</h4>
+        <p>Seg - Sex: 18:00 - 00:00<br>Sáb - Dom: 12:00 - 00:00</p>
+      </div>
+
+      <div>
+        <h4>Siga-nos</h4>
+        <div class="socials">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:18px;color:rgba(255,255,255,0.5)">© 2025 Pizzaria Bella Itália — Todos os direitos reservados.</div>
+  </footer>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
